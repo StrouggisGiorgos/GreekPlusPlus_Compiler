@@ -1,5 +1,5 @@
-#Contributors
+# Contributors
 
-*Georgios Dimoudis
+* Georgios Dimoudis
 
-*Georgios Strouggis
+* Georgios Strouggis
